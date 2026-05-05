@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Guido — Colors: Contrast Amber</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  html, body { margin: 0; padding: 0; background: #fff; font-family: var(--font-sans); color: var(--fg-strong); }
+  .wrap { padding: 20px 24px; }
+  .row { display: grid; grid-template-columns: repeat(10, 1fr); gap: 8px; }
+  .sw { border-radius: var(--radius-sm); border: 1px solid rgba(0,0,0,0.04); padding: 10px 10px 12px; height: 92px; display: flex; flex-direction: column; justify-content: flex-end; }
+  .sw .step { font-size: 11px; font-weight: 600; letter-spacing: 0.04em; }
+  .sw .hex  { font-family: var(--font-mono); font-size: 10px; opacity: 0.7; }
+  .light { color: var(--slate-900); }
+  .dark  { color: #fff; }
+  .meta { display: flex; gap: 10px; align-items: baseline; margin-bottom: 12px; }
+  .meta h4 { margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--slate-900); }
+  .meta span { font-size: 12px; color: var(--fg-muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta"><h4>Contrast Amber</h4><span>#ff8a00 · for marketing &amp; presentations</span></div>
+  <div class="row">
+    <div class="sw light" style="background: var(--guido-amber-50)"><div class="step">50</div><div class="hex">#fff6e5</div></div>
+    <div class="sw light" style="background: var(--guido-amber-100)"><div class="step">100</div><div class="hex">#ffe8b8</div></div>
+    <div class="sw light" style="background: var(--guido-amber-200)"><div class="step">200</div><div class="hex">#ffd280</div></div>
+    <div class="sw light" style="background: var(--guido-amber-300)"><div class="step">300</div><div class="hex">#ffb84d</div></div>
+    <div class="sw light" style="background: var(--guido-amber-400)"><div class="step">400</div><div class="hex">#ffa01f</div></div>
+    <div class="sw light" style="background: var(--guido-amber-500)"><div class="step">500</div><div class="hex">#ff8a00</div></div>
+    <div class="sw dark"  style="background: var(--guido-amber-600)"><div class="step">600</div><div class="hex">#e57300</div></div>
+    <div class="sw dark"  style="background: var(--guido-amber-700)"><div class="step">700</div><div class="hex">#b85a00</div></div>
+    <div class="sw dark"  style="background: var(--guido-amber-800)"><div class="step">800</div><div class="hex">#8a4300</div></div>
+    <div class="sw dark"  style="background: var(--guido-amber-900)"><div class="step">900</div><div class="hex">#5c2d00</div></div>
+  </div>
+</div>
+</body>
+</html>

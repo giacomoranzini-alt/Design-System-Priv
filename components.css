@@ -1,0 +1,177 @@
+/* ============================================================
+   Guido Components
+   ------------------------------------------------------------
+   Low-level component classes composed with the tokens from
+   colors_and_type.css. Import both stylesheets.
+   ============================================================ */
+
+/* ----- Buttons ---------------------------------------------- */
+.g-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: var(--font-sans);
+  font-weight: var(--weight-semibold);
+  font-size: var(--text-sm);
+  line-height: 1;
+  padding: 10px 16px;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition:
+    background var(--duration-base) var(--ease-standard),
+    border-color var(--duration-base) var(--ease-standard),
+    color var(--duration-base) var(--ease-standard),
+    box-shadow var(--duration-base) var(--ease-standard),
+    transform var(--duration-fast) var(--ease-standard);
+  user-select: none;
+  white-space: nowrap;
+}
+.g-btn:focus-visible { outline: none; box-shadow: var(--shadow-focus); }
+.g-btn:active { transform: translateY(0.5px); }
+.g-btn:disabled { cursor: not-allowed; opacity: 0.55; }
+
+.g-btn-lg { padding: 14px 20px; font-size: var(--text-base); }
+.g-btn-sm { padding: 7px 12px; font-size: var(--text-xs); }
+
+.g-btn-primary {
+  background: var(--slate-900);
+  color: var(--slate-0);
+}
+.g-btn-primary:hover:not(:disabled) { background: var(--slate-800); }
+
+.g-btn-brand {
+  background: var(--guido-blue-500);
+  color: var(--slate-0);
+}
+.g-btn-brand:hover:not(:disabled) { background: var(--guido-blue-600); }
+
+.g-btn-brand-outline {
+  background: transparent;
+  color: var(--guido-blue-600);
+  border-color: var(--guido-blue-500);
+}
+.g-btn-brand-outline:hover:not(:disabled) {
+  background: var(--guido-blue-50);
+  border-color: var(--guido-blue-600);
+}
+
+.g-btn-accent {
+  background: var(--guido-amber-500);
+  color: var(--slate-900);
+}
+.g-btn-accent:hover:not(:disabled) { background: var(--guido-amber-400); }
+
+.g-btn-secondary {
+  background: var(--slate-0);
+  color: var(--slate-700);
+  border-color: var(--slate-300);
+}
+.g-btn-secondary:hover:not(:disabled) {
+  border-color: var(--slate-900);
+  color: var(--slate-900);
+}
+
+.g-btn-ghost {
+  background: transparent;
+  color: var(--slate-700);
+}
+.g-btn-ghost:hover:not(:disabled) { background: var(--slate-100); color: var(--slate-900); }
+
+.g-btn-danger {
+  background: var(--danger-500);
+  color: var(--slate-0);
+}
+.g-btn-danger:hover:not(:disabled) { background: var(--danger-600); }
+
+/* ----- Inputs ----------------------------------------------- */
+.g-input, .g-select, .g-textarea {
+  width: 100%;
+  background: var(--slate-0);
+  color: var(--slate-900);
+  border: 1px solid var(--slate-300);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  line-height: 1.4;
+  transition: border-color var(--duration-base) var(--ease-standard),
+              box-shadow var(--duration-base) var(--ease-standard);
+  outline: none;
+  box-sizing: border-box;
+}
+.g-input::placeholder, .g-textarea::placeholder { color: var(--fg-subtle); }
+.g-input:hover, .g-select:hover, .g-textarea:hover { border-color: var(--slate-500); }
+.g-input:focus, .g-select:focus, .g-textarea:focus {
+  border-color: var(--guido-blue-500);
+  box-shadow: var(--shadow-focus);
+}
+.g-input[aria-invalid="true"] {
+  border-color: var(--danger-500);
+  box-shadow: var(--shadow-focus-danger);
+}
+.g-input:disabled {
+  background: var(--slate-50);
+  color: var(--fg-subtle);
+  border-color: var(--slate-200);
+  cursor: not-allowed;
+}
+.g-field { display: flex; flex-direction: column; gap: 6px; }
+.g-field-label {
+  font-size: var(--text-xs);
+  font-weight: var(--weight-semibold);
+  color: var(--slate-700);
+  letter-spacing: 0.01em;
+}
+.g-field-hint { font-size: var(--text-xs); color: var(--fg-muted); }
+.g-field-error { font-size: var(--text-xs); color: var(--fg-danger); }
+
+/* ----- Cards ------------------------------------------------ */
+.g-card {
+  background: var(--slate-0);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  box-shadow: var(--shadow-xs);
+}
+.g-card-raised { box-shadow: var(--shadow-md); border-color: transparent; }
+.g-card-flat   { box-shadow: none; }
+.g-card-inverse {
+  background: var(--slate-900);
+  color: var(--slate-0);
+  border-color: var(--slate-900);
+}
+.g-card-accent {
+  background: var(--guido-amber-50);
+  border-color: var(--guido-amber-200);
+}
+.g-card-brand {
+  background: var(--guido-blue-50);
+  border-color: var(--guido-blue-200);
+}
+
+/* ----- Badges / Chips --------------------------------------- */
+.g-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: var(--radius-xl);
+  font-size: var(--text-xs);
+  font-weight: var(--weight-semibold);
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+.g-badge .dot { width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+
+.g-badge-neutral { background: var(--slate-100); color: var(--slate-700); }
+.g-badge-brand   { background: var(--guido-blue-50); color: var(--guido-blue-700); }
+.g-badge-accent  { background: var(--guido-amber-50); color: var(--guido-amber-700); }
+.g-badge-success { background: var(--success-50); color: var(--success-700); }
+.g-badge-warning { background: var(--warning-50); color: var(--warning-700); }
+.g-badge-danger  { background: var(--danger-50);  color: var(--danger-700); }
+
+/* ----- Divider / Surfaces ----------------------------------- */
+.g-divider { height: 1px; background: var(--border-subtle); border: 0; margin: 0; }

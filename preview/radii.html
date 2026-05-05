@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Guido — Radii</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  html,body{margin:0;padding:0;background:#fff;font-family:var(--font-sans);}
+  .wrap{padding:18px 24px;}
+  .row{display:grid;grid-template-columns:repeat(7,1fr);gap:14px;}
+  .tile{background:var(--surface-sunken);border:1px solid var(--border-subtle);height:80px;display:flex;align-items:center;justify-content:center;}
+  .cell{display:flex;flex-direction:column;gap:6px;}
+  .name{font-family:var(--font-mono);font-size:11px;color:var(--fg-muted);text-align:center;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="row">
+    <div class="cell"><div class="tile" style="border-radius:var(--radius-xs)"></div><div class="name">xs · 4</div></div>
+    <div class="cell"><div class="tile" style="border-radius:var(--radius-sm)"></div><div class="name">sm · 6</div></div>
+    <div class="cell"><div class="tile" style="border-radius:var(--radius-md)"></div><div class="name">md · 10</div></div>
+    <div class="cell"><div class="tile" style="border-radius:var(--radius-lg)"></div><div class="name">lg · 14</div></div>
+    <div class="cell"><div class="tile" style="border-radius:var(--radius-xl)"></div><div class="name">xl · 20</div></div>
+    <div class="cell"><div class="tile" style="border-radius:var(--radius-2xl)"></div><div class="name">2xl · 28</div></div>
+    <div class="cell"><div class="tile" style="border-radius:var(--radius-full)"></div><div class="name">full</div></div>
+  </div>
+</div>
+</body>
+</html>

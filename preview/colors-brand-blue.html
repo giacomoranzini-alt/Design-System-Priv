@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Guido — Colors: Brand Blue</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  html, body { margin: 0; padding: 0; background: #fff; font-family: var(--font-sans); color: var(--fg-strong); }
+  .wrap { padding: 20px 24px; }
+  .row { display: grid; grid-template-columns: repeat(10, 1fr); gap: 8px; }
+  .sw { border-radius: var(--radius-sm); border: 1px solid rgba(0,0,0,0.04); padding: 10px 10px 12px; height: 92px; display: flex; flex-direction: column; justify-content: flex-end; }
+  .sw .step { font-size: 11px; font-weight: 600; letter-spacing: 0.04em; }
+  .sw .hex  { font-family: var(--font-mono); font-size: 10px; opacity: 0.7; }
+  .light { color: var(--slate-900); }
+  .dark  { color: #fff; }
+  .meta { display: flex; gap: 10px; align-items: baseline; margin-bottom: 12px; }
+  .meta h4 { margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--slate-900); }
+  .meta span { font-size: 12px; color: var(--fg-muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta"><h4>Brand Blue</h4><span>#36a9e1 · io guido</span></div>
+  <div class="row">
+    <div class="sw light" style="background: var(--guido-blue-50)"><div class="step">50</div><div class="hex">#eef9fe</div></div>
+    <div class="sw light" style="background: var(--guido-blue-100)"><div class="step">100</div><div class="hex">#d5f0fc</div></div>
+    <div class="sw light" style="background: var(--guido-blue-200)"><div class="step">200</div><div class="hex">#a5e1f7</div></div>
+    <div class="sw light" style="background: var(--guido-blue-300)"><div class="step">300</div><div class="hex">#6fcef0</div></div>
+    <div class="sw light" style="background: var(--guido-blue-400)"><div class="step">400</div><div class="hex">#4bbbe8</div></div>
+    <div class="sw dark"  style="background: var(--guido-blue-500)"><div class="step">500</div><div class="hex">#36a9e1</div></div>
+    <div class="sw dark"  style="background: var(--guido-blue-600)"><div class="step">600</div><div class="hex">#1f8bc1</div></div>
+    <div class="sw dark"  style="background: var(--guido-blue-700)"><div class="step">700</div><div class="hex">#186e9c</div></div>
+    <div class="sw dark"  style="background: var(--guido-blue-800)"><div class="step">800</div><div class="hex">#155976</div></div>
+    <div class="sw dark"  style="background: var(--guido-blue-900)"><div class="step">900</div><div class="hex">#0e3f55</div></div>
+  </div>
+</div>
+</body>
+</html>

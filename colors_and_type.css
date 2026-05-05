@@ -1,0 +1,294 @@
+/* ============================================================
+   Guido Design System — Color & Type Foundations
+   ------------------------------------------------------------
+   Use Inter exclusively (display + body). Barlow is retired.
+   Base tokens are raw colors; semantic tokens reference them.
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+  /* ----------------------------------------
+     1. BRAND — primary identity colors
+     ---------------------------------------- */
+  --guido-blue-50:  #eef9fe;
+  --guido-blue-100: #d5f0fc;
+  --guido-blue-200: #a5e1f7;
+  --guido-blue-300: #6fcef0;
+  --guido-blue-400: #4bbbe8;
+  --guido-blue-500: #36a9e1;   /* CORE brand blue — "Io guido" */
+  --guido-blue-600: #1f8bc1;
+  --guido-blue-700: #186e9c;
+  --guido-blue-800: #155976;
+  --guido-blue-900: #0e3f55;
+
+  /* ----------------------------------------
+     2. CONTRAST ACCENT — for decks, flyers, marketing
+     A warm signal amber that plays against the cool blues,
+     evokes Swiss road signage & workshop markers.
+     ---------------------------------------- */
+  --guido-amber-50:  #fff6e5;
+  --guido-amber-100: #ffe8b8;
+  --guido-amber-200: #ffd280;
+  --guido-amber-300: #ffb84d;
+  --guido-amber-400: #ffa01f;
+  --guido-amber-500: #ff8a00;  /* CORE contrast accent */
+  --guido-amber-600: #e57300;
+  --guido-amber-700: #b85a00;
+  --guido-amber-800: #8a4300;
+  --guido-amber-900: #5c2d00;
+
+  /* ----------------------------------------
+     3. NEUTRALS — precision-cool slate ramp
+     (Replaces the old Secondary 1-4 with an 11-step scale)
+     ---------------------------------------- */
+  --slate-0:   #ffffff;
+  --slate-25:  #fafbfc;
+  --slate-50:  #f5f8f9;   /* page bg (legacy Secondary 4) */
+  --slate-100: #eef2f5;
+  --slate-200: #dfe5ea;
+  --slate-300: #c3cfd5;   /* borders (legacy Secondary 3) */
+  --slate-400: #9aa8b0;
+  --slate-500: #788287;   /* muted text (legacy Secondary 2) */
+  --slate-600: #5a656a;
+  --slate-700: #3c4144;   /* body text (legacy Secondary 1) */
+  --slate-800: #1f2528;
+  --slate-900: #070808;   /* ink (legacy Primary) */
+
+  /* ----------------------------------------
+     4. SEMANTIC STATUS — feedback colors
+     ---------------------------------------- */
+  --success-50:  #e8f6ee;
+  --success-100: #c8e9d4;
+  --success-500: #2ea562;
+  --success-600: #228148;
+  --success-700: #1a6238;
+
+  --warning-50:  #fff6e0;
+  --warning-100: #ffe4a3;
+  --warning-500: #f5a623;
+  --warning-600: #c6821a;
+  --warning-700: #8a5c12;
+
+  --danger-50:   #fdecec;
+  --danger-100:  #f8c8c8;
+  --danger-500:  #dc3545;
+  --danger-600:  #b02633;
+  --danger-700:  #821b25;
+
+  --info-50:     #eef9fe;
+  --info-100:    #d5f0fc;
+  --info-500:    #36a9e1;
+  --info-600:    #1f8bc1;
+  --info-700:    #186e9c;
+
+  /* ----------------------------------------
+     5. SEMANTIC ROLES — use these in components
+     ---------------------------------------- */
+  /* Surfaces */
+  --surface-page:        var(--slate-50);
+  --surface-raised:      var(--slate-0);
+  --surface-sunken:      var(--slate-100);
+  --surface-inverse:     var(--slate-900);
+  --surface-brand:       var(--guido-blue-500);
+  --surface-brand-soft:  var(--guido-blue-50);
+  --surface-accent:      var(--guido-amber-500);
+  --surface-accent-soft: var(--guido-amber-50);
+
+  /* Foreground / text */
+  --fg-strong:      var(--slate-900);   /* headlines, ink */
+  --fg-default:     var(--slate-700);   /* body text */
+  --fg-muted:       var(--slate-500);   /* secondary, captions */
+  --fg-subtle:      var(--slate-400);   /* placeholders, hints */
+  --fg-disabled:    var(--slate-300);
+  --fg-on-brand:    var(--slate-0);
+  --fg-on-accent:   var(--slate-900);
+  --fg-on-inverse:  var(--slate-0);
+  --fg-brand:       var(--guido-blue-600);
+  --fg-accent:      var(--guido-amber-600);
+  --fg-success:     var(--success-600);
+  --fg-warning:     var(--warning-600);
+  --fg-danger:      var(--danger-600);
+
+  /* Borders */
+  --border-subtle:    var(--slate-200);
+  --border-default:   var(--slate-300);
+  --border-strong:    var(--slate-500);
+  --border-inverse:   var(--slate-900);
+  --border-brand:     var(--guido-blue-500);
+  --border-accent:    var(--guido-amber-500);
+  --border-focus:     var(--guido-blue-500);
+  --border-danger:    var(--danger-500);
+
+  /* ----------------------------------------
+     6. TYPOGRAPHY — Inter everywhere
+     ---------------------------------------- */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+               'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace;
+
+  /* Type scale — display uses tighter letter-spacing */
+  --text-xs:    12px;
+  --text-sm:    14px;
+  --text-base:  16px;
+  --text-md:    18px;
+  --text-lg:    20px;
+  --text-xl:    24px;
+  --text-2xl:   30px;
+  --text-3xl:   36px;
+  --text-4xl:   48px;
+  --text-5xl:   60px;
+  --text-6xl:   72px;
+  --text-7xl:   96px;
+
+  /* Line height */
+  --lh-tight:   1.15;
+  --lh-snug:    1.3;
+  --lh-normal:  1.5;
+  --lh-relaxed: 1.65;
+
+  /* Tracking */
+  --tracking-tighter: -0.03em;
+  --tracking-tight:   -0.02em;
+  --tracking-normal:  0em;
+  --tracking-wide:    0.02em;
+  --tracking-caps:    0.08em;
+
+  /* Weights */
+  --weight-light:    300;
+  --weight-regular:  400;
+  --weight-medium:   500;
+  --weight-semibold: 600;
+  --weight-bold:     700;
+  --weight-black:    800;
+
+  /* ----------------------------------------
+     7. SPACING — 4px base grid
+     ---------------------------------------- */
+  --space-0:   0;
+  --space-1:   4px;
+  --space-2:   8px;
+  --space-3:   12px;
+  --space-4:   16px;
+  --space-5:   20px;
+  --space-6:   24px;
+  --space-8:   32px;
+  --space-10:  40px;
+  --space-12:  48px;
+  --space-16:  64px;
+  --space-20:  80px;
+  --space-24:  96px;
+
+  /* ----------------------------------------
+     8. RADII — medium rounding throughout
+     ---------------------------------------- */
+  --radius-xs:   4px;
+  --radius-sm:   6px;
+  --radius-md:   10px;   /* standard */
+  --radius-lg:   14px;
+  --radius-xl:   20px;   /* pill/chip */
+  --radius-2xl:  28px;
+  --radius-full: 9999px;
+
+  /* ----------------------------------------
+     9. SHADOWS — cool, subtle, Swiss-precise
+     ---------------------------------------- */
+  --shadow-xs:  0 1px 2px 0 rgba(15, 63, 85, 0.06);
+  --shadow-sm:  0 2px 4px -1px rgba(15, 63, 85, 0.08),
+                0 1px 2px -1px rgba(15, 63, 85, 0.06);
+  --shadow-md:  0 6px 12px -3px rgba(15, 63, 85, 0.08),
+                0 2px 4px -2px rgba(15, 63, 85, 0.06);
+  --shadow-lg:  0 15px 25px -8px rgba(15, 63, 85, 0.12),
+                0 4px 10px -4px rgba(15, 63, 85, 0.06);
+  --shadow-xl:  0 30px 50px -15px rgba(15, 63, 85, 0.18),
+                0 8px 16px -6px rgba(15, 63, 85, 0.08);
+  --shadow-focus: 0 0 0 3px rgba(54, 169, 225, 0.25);
+  --shadow-focus-danger: 0 0 0 3px rgba(220, 53, 69, 0.25);
+
+  /* ----------------------------------------
+     10. MOTION — calm, confident
+     ---------------------------------------- */
+  --duration-fast:   120ms;
+  --duration-base:   200ms;
+  --duration-slow:   320ms;
+  --ease-standard:   cubic-bezier(0.2, 0, 0, 1);    /* Swiss calm */
+  --ease-emphasize:  cubic-bezier(0.3, 0, 0, 1);
+  --ease-decel:      cubic-bezier(0, 0, 0.2, 1);
+  --ease-accel:      cubic-bezier(0.4, 0, 1, 1);
+}
+
+/* =============================================================
+   SEMANTIC TEXT STYLES — apply via class
+   ============================================================= */
+
+.g-display-xl,
+.g-display-lg,
+.g-display-md,
+.g-display-sm,
+.g-h1, .g-h2, .g-h3, .g-h4, .g-h5, .g-h6 {
+  font-family: var(--font-sans);
+  color: var(--fg-strong);
+  font-feature-settings: 'ss01', 'cv11';
+}
+
+.g-display-xl { font-size: var(--text-7xl); font-weight: var(--weight-bold); line-height: var(--lh-tight); letter-spacing: var(--tracking-tighter); }
+.g-display-lg { font-size: var(--text-6xl); font-weight: var(--weight-bold); line-height: var(--lh-tight); letter-spacing: var(--tracking-tighter); }
+.g-display-md { font-size: var(--text-5xl); font-weight: var(--weight-bold); line-height: var(--lh-tight); letter-spacing: var(--tracking-tight); }
+.g-display-sm { font-size: var(--text-4xl); font-weight: var(--weight-bold); line-height: var(--lh-tight); letter-spacing: var(--tracking-tight); }
+
+.g-h1 { font-size: var(--text-4xl); font-weight: var(--weight-bold);     line-height: var(--lh-tight); letter-spacing: var(--tracking-tight); }
+.g-h2 { font-size: var(--text-3xl); font-weight: var(--weight-bold);     line-height: var(--lh-tight); letter-spacing: var(--tracking-tight); }
+.g-h3 { font-size: var(--text-2xl); font-weight: var(--weight-semibold); line-height: var(--lh-snug);  letter-spacing: var(--tracking-tight); }
+.g-h4 { font-size: var(--text-xl);  font-weight: var(--weight-semibold); line-height: var(--lh-snug); }
+.g-h5 { font-size: var(--text-md);  font-weight: var(--weight-semibold); line-height: var(--lh-snug); }
+.g-h6 { font-size: var(--text-base); font-weight: var(--weight-semibold); line-height: var(--lh-snug); }
+
+.g-body-lg,
+.g-body,
+.g-body-sm,
+.g-body-xs {
+  font-family: var(--font-sans);
+  color: var(--fg-default);
+  font-weight: var(--weight-regular);
+  line-height: var(--lh-normal);
+}
+.g-body-lg { font-size: var(--text-lg); }
+.g-body    { font-size: var(--text-base); }
+.g-body-sm { font-size: var(--text-sm); }
+.g-body-xs { font-size: var(--text-xs); line-height: var(--lh-snug); }
+
+.g-caption {
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  font-weight: var(--weight-medium);
+  line-height: var(--lh-snug);
+  color: var(--fg-muted);
+}
+
+.g-overline {
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  font-weight: var(--weight-semibold);
+  line-height: 1;
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--fg-muted);
+}
+
+.g-code {
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+  font-weight: var(--weight-medium);
+  background: var(--surface-sunken);
+  border: 1px solid var(--border-subtle);
+  padding: 2px 6px;
+  border-radius: var(--radius-xs);
+  color: var(--fg-strong);
+}
+
+.g-muted   { color: var(--fg-muted); }
+.g-strong  { color: var(--fg-strong); }
+.g-brand   { color: var(--fg-brand); }
+.g-accent  { color: var(--fg-accent); }
+.g-success { color: var(--fg-success); }
+.g-danger  { color: var(--fg-danger); }

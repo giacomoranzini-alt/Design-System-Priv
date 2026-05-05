@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Guido — Semantic Status</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  html, body { margin: 0; padding: 0; background: #fff; font-family: var(--font-sans); color: var(--fg-strong); }
+  .wrap { padding: 20px 24px; }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .card { border: 1px solid var(--border-subtle); border-radius: var(--radius-md); overflow: hidden; }
+  .card .band { height: 44px; display: flex; align-items: center; padding: 0 14px; color: #fff; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; }
+  .card .body { padding: 10px 14px 12px; }
+  .card .row { display: flex; gap: 6px; margin-top: 6px; }
+  .chip { height: 22px; width: 22px; border-radius: 5px; border: 1px solid rgba(0,0,0,0.04); }
+  .label { font-size: 11px; color: var(--fg-muted); font-family: var(--font-mono); }
+  .meta { display: flex; gap: 10px; align-items: baseline; margin-bottom: 12px; }
+  .meta h4 { margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--slate-900); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta"><h4>Semantic · Status</h4></div>
+  <div class="grid">
+    <div class="card">
+      <div class="band" style="background: var(--success-500)">Success · 500</div>
+      <div class="body">
+        <div class="row"><span class="chip" style="background: var(--success-50)"></span><span class="chip" style="background: var(--success-100)"></span><span class="chip" style="background: var(--success-500)"></span><span class="chip" style="background: var(--success-600)"></span><span class="chip" style="background: var(--success-700)"></span></div>
+        <div class="label">50 · 100 · 500 · 600 · 700</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="band" style="background: var(--warning-500); color: var(--slate-900)">Warning · 500</div>
+      <div class="body">
+        <div class="row"><span class="chip" style="background: var(--warning-50)"></span><span class="chip" style="background: var(--warning-100)"></span><span class="chip" style="background: var(--warning-500)"></span><span class="chip" style="background: var(--warning-600)"></span><span class="chip" style="background: var(--warning-700)"></span></div>
+        <div class="label">50 · 100 · 500 · 600 · 700</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="band" style="background: var(--danger-500)">Danger · 500</div>
+      <div class="body">
+        <div class="row"><span class="chip" style="background: var(--danger-50)"></span><span class="chip" style="background: var(--danger-100)"></span><span class="chip" style="background: var(--danger-500)"></span><span class="chip" style="background: var(--danger-600)"></span><span class="chip" style="background: var(--danger-700)"></span></div>
+        <div class="label">50 · 100 · 500 · 600 · 700</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="band" style="background: var(--info-500)">Info · 500</div>
+      <div class="body">
+        <div class="row"><span class="chip" style="background: var(--info-50)"></span><span class="chip" style="background: var(--info-100)"></span><span class="chip" style="background: var(--info-500)"></span><span class="chip" style="background: var(--info-600)"></span><span class="chip" style="background: var(--info-700)"></span></div>
+        <div class="label">50 · 100 · 500 · 600 · 700</div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

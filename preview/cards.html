@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Guido — Cards</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<link rel="stylesheet" href="../components.css">
+<style>
+  html,body{margin:0;padding:0;background:var(--surface-page);font-family:var(--font-sans);}
+  .wrap{padding:22px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+  .title{font-size:12px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--fg-muted);margin:0 0 4px;}
+  .h {font-size:18px;font-weight:600;color:var(--fg-strong);margin:0 0 8px;}
+  .p{font-size:13px;color:var(--fg-default);margin:0;line-height:1.5;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="g-card">
+    <div class="title">Default</div>
+    <div class="h">Next appointment</div>
+    <p class="p">Tuesday · AutoZentrum Zürich · 09:30</p>
+  </div>
+  <div class="g-card g-card-raised">
+    <div class="title">Raised</div>
+    <div class="h">Vehicle overview</div>
+    <p class="p">VW Golf · ZH 486 291 · 64'200 km</p>
+  </div>
+  <div class="g-card g-card-brand">
+    <div class="title" style="color:var(--guido-blue-700)">Brand</div>
+    <div class="h">MFK inspection due</div>
+    <p class="p">Book before 30 May to avoid fines.</p>
+  </div>
+  <div class="g-card g-card-accent">
+    <div class="title" style="color:var(--guido-amber-700)">Accent</div>
+    <div class="h">Seasonal reminder</div>
+    <p class="p">Switch to summer tires this week.</p>
+  </div>
+  <div class="g-card g-card-inverse">
+    <div class="title" style="color:var(--slate-300)">Inverse</div>
+    <div class="h" style="color:#fff">Fleet CFO report</div>
+    <p class="p" style="color:var(--slate-300)">Q1 · 42 vehicles · CHF 18'420 total service cost.</p>
+  </div>
+  <div class="g-card g-card-flat">
+    <div class="title">Flat</div>
+    <div class="h">Recent activity</div>
+    <p class="p">4 services completed · 2 pending approval.</p>
+  </div>
+</div>
+</body>
+</html>

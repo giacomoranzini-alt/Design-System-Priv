@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Guido — Logo Lockups</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  html,body{margin:0;padding:0;background:#fff;font-family:var(--font-sans);}
+  .wrap{padding:20px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;}
+  .tile{border:1px solid var(--border-subtle);border-radius:var(--radius-md);padding:18px;display:flex;align-items:center;justify-content:center;height:110px;}
+  .dark{background:var(--slate-900);border-color:var(--slate-900);}
+  .brand{background:var(--guido-blue-500);border-color:var(--guido-blue-500);}
+  .amber{background:var(--guido-amber-500);border-color:var(--guido-amber-500);}
+  .label{margin-top:6px;font-family:var(--font-mono);font-size:10px;color:var(--fg-muted);text-align:center;}
+  .cell{display:flex;flex-direction:column;gap:4px;}
+  img{max-width:100%;max-height:60px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="cell"><div class="tile"><img src="../assets/logo-primary.svg" alt=""></div><div class="label">primary · on light</div></div>
+  <div class="cell"><div class="tile dark"><img src="../assets/logo-on-dark.svg" alt=""></div><div class="label">inverse · on dark</div></div>
+  <div class="cell"><div class="tile brand"><img src="../assets/logo-all-white.svg" alt=""></div><div class="label">on brand blue · all white</div></div>
+  <div class="cell"><div class="tile"><img src="../assets/logo-mark.svg" alt="" style="max-height:70px"></div><div class="label">mark · app icon</div></div>
+  <div class="cell"><div class="tile dark"><img src="../assets/logo-mark-on-dark.svg" alt="" style="max-height:70px"></div><div class="label">mark · on dark</div></div>
+  <div class="cell"><div class="tile amber"><img src="../assets/logo-all-dark.svg" alt=""></div><div class="label">on amber · all dark</div></div>
+</div>
+</body>
+</html>

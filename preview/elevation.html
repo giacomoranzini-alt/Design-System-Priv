@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Guido — Elevation</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  html,body{margin:0;padding:0;background:var(--surface-page);font-family:var(--font-sans);}
+  .wrap{padding:28px 24px;}
+  .row{display:grid;grid-template-columns:repeat(5,1fr);gap:22px;}
+  .tile{background:#fff;border:1px solid var(--border-subtle);height:90px;border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:500;color:var(--fg-muted);}
+  .cell{display:flex;flex-direction:column;gap:8px;}
+  .name{font-family:var(--font-mono);font-size:11px;color:var(--fg-muted);text-align:center;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="row">
+    <div class="cell"><div class="tile" style="box-shadow:var(--shadow-xs)">XS</div><div class="name">shadow-xs</div></div>
+    <div class="cell"><div class="tile" style="box-shadow:var(--shadow-sm)">SM</div><div class="name">shadow-sm</div></div>
+    <div class="cell"><div class="tile" style="box-shadow:var(--shadow-md)">MD</div><div class="name">shadow-md</div></div>
+    <div class="cell"><div class="tile" style="box-shadow:var(--shadow-lg)">LG</div><div class="name">shadow-lg</div></div>
+    <div class="cell"><div class="tile" style="box-shadow:var(--shadow-xl)">XL</div><div class="name">shadow-xl</div></div>
+  </div>
+</div>
+</body>
+</html>
